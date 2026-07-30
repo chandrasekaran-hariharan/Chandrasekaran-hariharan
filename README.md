@@ -6,10 +6,27 @@ I am a System Safety Lead with 11+ years of experience designing safety-critical
 Throughout my career, I have led multidisciplinary engineering teams in delivering scalable safety architectures, translating complex customer requirements into robust system designs, and ensuring compliance with ISO 26262 from concept through production.
 
 ---
+**Technical Interests**
 
+- Functional Safety (ISO 26262)
+- SOTIF (ISO 21448)
+- Model-Based Systems Engineering
+- System Architecture
+- Embedded Systems
+- AUTOSAR Classic
+- Infineon AURIX
+- Mobileye EyeQ
+- Radar & Camera Fusion
+- CAN Communication
+- Embedded C/C++
+- Python Automation
+- Perception Algorithms
+- Control Theory
+
+---
 What I Work On
 
-Functional Safety Engineering
+**Functional Safety Engineering**
 
 I develop safety concepts and system architectures for Advanced Driver Assistance Systems (ADAS), performing activities throughout the ISO 26262 safety lifecycle, including:
 
@@ -25,7 +42,7 @@ I develop safety concepts and system architectures for Advanced Driver Assistanc
 
 ---
 
-System Architecture & MBSE
+**System Architecture & MBSE**
 
 A significant part of my work involves defining complete ADAS system architectures using Model-Based Systems Engineering (MBSE).
 
@@ -42,7 +59,9 @@ This includes:
 
 I primarily use SysML and Enterprise Architect to transform customer features into structured system architectures that remain traceable from requirements through verification.
 
-ADAS Platform Development
+---
+
+**ADAS Platform Development**
 
 My experience includes the development of safety architectures for features such as:
 
@@ -57,7 +76,7 @@ My experience includes the development of safety architectures for features such
 
 ---
 
-Mobileye EyeQ Integration
+**Mobileye EyeQ Integration**
 
 I have worked on integrating Mobileye EyeQ-based perception systems into safety-critical ADAS architectures.
 
@@ -71,7 +90,7 @@ My responsibilities include:
 
 ---
 
-Infineon AURIX Safety Architecture
+**Infineon AURIX Safety Architecture**
 
 I have experience integrating Infineon AURIX TC38x microcontrollers within ISO 26262-compliant ECU architectures.
 
@@ -91,7 +110,7 @@ Areas of interest include:
 
 ---
 
-Engineering Leadership
+**Engineering Leadership**
 
 Beyond technical development, I enjoy leading engineering teams and establishing reusable engineering practices.
 
@@ -102,24 +121,3 @@ Highlights include:
 - Developing reusable safety architectures that significantly reduce development and validation effort
 - Supporting customer technical reviews and safety assessments
 - Mentoring engineers in functional safety and systems engineering
-
----
-
-Technical Interests
-
-- Functional Safety (ISO 26262)
-- SOTIF (ISO 21448)
-- Model-Based Systems Engineering
-- System Architecture
-- Embedded Systems
-- AUTOSAR Classic
-- Infineon AURIX
-- Mobileye EyeQ
-- Radar & Camera Fusion
-- CAN Communication
-- Embedded C/C++
-- Python Automation
-- Perception Algorithms
-- Control Theory
-
----
